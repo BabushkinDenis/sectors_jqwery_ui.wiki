@@ -1,5 +1,7 @@
 ### Вопросы и ответы (FAQ) ###
 
+[custom button](../tree/master/examples/Custom%20button "Кастомная кнопка")
+
 <details>
     <summary>
         Как обновить виджет и при этом сохранить свои настройки конфигурации
