@@ -4,7 +4,7 @@
 
 Скрыть контейнер с Чатом. 
 
-##### Пример
+**Пример**
 
 ```html
 <button onclick="ThreadsWidget.hideChat()">Скрыть</button>
