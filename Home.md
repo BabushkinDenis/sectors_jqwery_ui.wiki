@@ -1,5 +1,15 @@
 <!--mdMenu:ru-->
 
+#### `SDK API ThreadsWidget.hideChat()`
+
+Скрыть контейнер с Чатом. 
+
+##### Пример
+
+```html
+<button onclick="ThreadsWidget.hideChat()">Скрыть</button>
+```
+
 
 ### Общая информация
 
