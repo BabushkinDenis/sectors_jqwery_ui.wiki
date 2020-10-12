@@ -1,6 +1,6 @@
 <!--mdMenu:ru-->
 
-(hekko)[#hello]
+[hekko](#hello)
 
 ### Общая информация
 
