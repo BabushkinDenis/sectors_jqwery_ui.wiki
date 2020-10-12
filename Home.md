@@ -1,6 +1,6 @@
 <!--mdMenu:ru-->
 
-[hekko](#hello-Мой-друг)
+[hekko](#user-content-hello-Мой-друг)
 
 ### Общая информация
 
