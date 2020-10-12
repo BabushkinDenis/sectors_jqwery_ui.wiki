@@ -1,6 +1,6 @@
 <!--mdMenu:ru-->
 
-[hekko](#user-content-hello-Мой-друг)
+[hekko](#user-content-Привет-hello)
 
 ### Общая информация
 
@@ -67,7 +67,7 @@ ThreadsWidget.version()
 ThreadsWidget.commitHash()
 ```
 
-#### Hello Мой друг
+#### Привет Hello
 
 Метод позволяет указать функцию обратного вызова, выполняющуюся при завершении загрузки Чата. 
 
