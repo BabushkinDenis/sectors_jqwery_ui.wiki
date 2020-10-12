@@ -1,5 +1,7 @@
 <!--mdMenu:ru-->
 
+(hekko)[#hello]
+
 ### Общая информация
 
 Для обращения методам и свойствам API используется глобальный объект `ThreadsWidget`
@@ -65,7 +67,7 @@ ThreadsWidget.version()
 ThreadsWidget.commitHash()
 ```
 
-#### `SDK API ThreadsWidget.onLoad(callback)`
+#### Hello
 
 Метод позволяет указать функцию обратного вызова, выполняющуюся при завершении загрузки Чата. 
 
